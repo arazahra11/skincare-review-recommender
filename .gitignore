@@ -1,0 +1,11 @@
+# Virtual environment & cache Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Jangan upload data mentah/checkpoint berat ke GitHub
+data/raw/
+data/processed/clean_reviews.parquet
+data/processed/aspect_sentiments.parquet
+*.csv
